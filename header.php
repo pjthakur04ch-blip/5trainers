@@ -88,14 +88,14 @@
     })(window, document, 'script', 'dataLayer', 'GTM-K3N4DF4B');</script>
   <!-- End Google Tag Manager -->
 
-
+<meta name="msvalidate.01" content="1D32BB5A7A457855CF9CB3009136A516" />
 </head>
 
 <body class="aos-all" id="transcroller-body">
     <nav>
       
-     <!-- <div class="no-container width90 top-contact-bar " style=" background-color: white; justify-content: end ;display:flex;">
-      <div class="" style="background-color: #ff8503; width:40%; border-radius:0px 0px 0px 0px; justify-content: end; margin-right: 16px; padding: 10px 15px;     clip-path: polygon(4% 0, 101% 0, 100% 100%, 0% 100%, 0 100%);">
+     <div class="no-container width80 top-contact-bar " style=" background-color: white; justify-content: end ;display:flex;">
+
         <div class="width90 d-flex" style="justify-content: end;">
             <div>
             <i class="fa-solid fa-phone icon"></i>
@@ -106,11 +106,10 @@
             <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@5trainers.com" class="text-black" style="text-decoration: none;" target="_blank">info@5trainers.com</a>
           </div>
         </div>
-      </div>
        
-      </div> -->
+      </div>
 
-      <div class="nocontainer width90">
+      <div class="nocontainer width80">
         <div class="wrapper">
           <div class="logo">
             <a href="<?php echo $linkPrefix; ?>index.php"><img src="<?php echo $assetPrefix; ?>assets/image/Final-logo.png" alt="" class="img-fluid"></a>
@@ -217,7 +216,7 @@
             <button type="button" class="brochure-btn d-block" data-bs-toggle="modal"
               data-bs-target="#staticBackdrop">Brochure</button>
           </ul>
-          </div>
+
           <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
             aria-labelledby="staticBackdropLabel" aria-hidden="true">
             <div class="modal-dialog">
@@ -262,6 +261,7 @@
               </div>
             </div>
           </div>
+
           <label for="menu-btn" class="btn menu-btn"><img src="<?php echo $assetPrefix; ?>assets/image/icon/toggle.png" alt=""></label>
         </div>
       </div>

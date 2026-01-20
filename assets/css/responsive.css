@@ -1,5 +1,11 @@
-/*  Smartphones (portrait and landscape) */
+/* Hide top contact bar on tablets and below */
+@media screen and (max-width: 768px) {
+  .top-contact-bar {
+    display: none !important;
+  }
+}
 
+/*  Smartphones (portrait and landscape) */
 @media only screen and (min-device-width: 300px) and (max-device-width: 480px) {
   .logo {
     width: 140px;
@@ -133,7 +139,7 @@
     font-size: 11px !important;
   }
   .hero-main{
-    top: 7% !important;
+    top: 11% !important;
     width: 86% !important;
   }
   .breadcumb{
@@ -144,7 +150,7 @@
   .slide-text p {
     font-size: 14px;
     line-height: 18px;
-    margin-top: 10px !important;
+    /* margin-top: 10px !important; */
   }
   #slide-show {
     height: 80vh !important;
@@ -2041,6 +2047,25 @@
     padding: 10px 0px 10px 0px;
     margin-bottom: 20px;
   }
+  /* Hide header brochure button at 1024 width */
+  .brochure-btn {
+    display: none !important;
+  }
+  /* Align expand arrows next to labels in header menu */
+  .nav-links .desktop-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .nav-links .desktop-item span {
+    display: inline-flex;
+    align-items: center;
+  }
+  .nav-links .desktop-item span img {
+    width: 10px;
+    height: auto;
+    margin-top: 0;
+  }
   .viewport a {
     font-size: 14px;
     letter-spacing: 0.05em;
@@ -2230,6 +2255,7 @@
 
   nav {
     top: 25px;
+    font-size: 13px;
   }
   .slide-text h2 {
     font-size: 32px;
